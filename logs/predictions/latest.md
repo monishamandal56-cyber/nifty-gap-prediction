@@ -1,38 +1,38 @@
 # 🟢 Nifty Gap Prediction
 
-**Generated:** 2026-11-27 11:57 IST
+**Generated:** 2026-11-30 13:17 IST
 
 ---
 
-## +0.39% (+98.7 pts)
+## +0.47% (+123.6 pts)
 ### GAP UP
 
 | Metric | Value |
 |---|---|
-| **Predicted open** | 25705.90 |
-| **80% band** | 25595 - 25796 |
-| **Last close** | 25607.20 (2026-11-27) |
+| **Predicted open** | 26274.20 |
+| **80% band** | 26162 - 26367 |
+| **Last close** | 26150.60 (2026-11-30) |
 
 ### Probabilities
 
 | Up | Flat | Down |
 |---|---|---|
-| 60.9% | 21.1% | 18.0% |
+| 74.8% | 9.7% | 15.6% |
 
 ### Strangle Setup
 
 ```
-Sell Put  at 25545
-Sell Call at 25876
+Sell Put  at 26112
+Sell Call at 26447
 ```
 
 ### Top Drivers
 
-- **INDA Intraday Trend**: 🟢 +0.300%
-- **US-Traded India ETF (INDA)**: 🟢 +0.130%
-- **India VIX Level**: 🟢 +0.063%
-- **Dow Jones Return**: 🟢 +0.052%
-- **USD/INR Currency Move**: 🔴 -0.023%
+- **INDA Intraday Trend**: 🟢 +0.332%
+- **Dow Jones Return**: 🟢 +0.189%
+- **US-Traded India ETF (INDA)**: 🔴 -0.120%
+- **India VIX Level**: 🟢 +0.062%
+- **Nasdaq Return**: 🟢 +0.058%
 
 ### Historical Validation
 
