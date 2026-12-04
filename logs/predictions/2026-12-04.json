@@ -1,0 +1,204 @@
+{
+  "gap_pct": 0.06,
+  "gap_points": 15.3,
+  "last_close": 25632.0,
+  "predicted_open": 25647.3,
+  "expected_low": 25536.9,
+  "expected_high": 25734.7,
+  "direction": "GAP UP",
+  "prob_up": 56.7,
+  "prob_flat": 23.4,
+  "prob_down": 19.9,
+  "drivers": [
+    [
+      "inda_ret",
+      {
+        "value": -0.53,
+        "contribution_pct": -0.08
+      }
+    ],
+    [
+      "vix_level",
+      {
+        "value": 15.78,
+        "contribution_pct": 0.058
+      }
+    ],
+    [
+      "crude_ret",
+      {
+        "value": -3.84,
+        "contribution_pct": 0.038
+      }
+    ],
+    [
+      "dow_ret",
+      {
+        "value": -0.2,
+        "contribution_pct": -0.031
+      }
+    ],
+    [
+      "vix_change",
+      {
+        "value": 3.05,
+        "contribution_pct": 0.031
+      }
+    ],
+    [
+      "nifty_prev_lower_wick",
+      {
+        "value": 0.25,
+        "contribution_pct": 0.029
+      }
+    ]
+  ],
+  "confidence_band_pct": 0.39,
+  "vol_scale": 1.0,
+  "lo_pct": -0.43,
+  "hi_pct": 0.341,
+  "date_of_last_close": "2026-12-04",
+  "validation_metrics": {
+    "test_samples": 729,
+    "directional_accuracy_pct": 73.8,
+    "mae_pct": 0.285,
+    "rmse_pct": 0.488,
+    "mae_points": 68.3,
+    "r2": 0.279,
+    "residual_std_oof": 0.4865,
+    "residual_p10": -0.4305,
+    "residual_p90": 0.3412,
+    "ci80_empirical_coverage_pct": 79.97
+  },
+  "drivers_formatted": [
+    {
+      "code": "inda_ret",
+      "name": "US-Traded India ETF (INDA)",
+      "current_value": -0.53,
+      "impact_pct": -0.08
+    },
+    {
+      "code": "vix_level",
+      "name": "India VIX Level",
+      "current_value": 15.78,
+      "impact_pct": 0.058
+    },
+    {
+      "code": "crude_ret",
+      "name": "Crude Oil Move",
+      "current_value": -3.84,
+      "impact_pct": 0.038
+    },
+    {
+      "code": "dow_ret",
+      "name": "Dow Jones Return",
+      "current_value": -0.2,
+      "impact_pct": -0.031
+    },
+    {
+      "code": "vix_change",
+      "name": "India VIX Daily Shift",
+      "current_value": 3.05,
+      "impact_pct": 0.031
+    },
+    {
+      "code": "nifty_prev_lower_wick",
+      "name": "Lower Wick (Dip Buying Support)",
+      "current_value": 0.25,
+      "impact_pct": 0.029
+    }
+  ],
+  "scenario_matrix": [
+    {
+      "sp500_scenario_pct": -2.0,
+      "predicted_gap_pct": -0.14,
+      "predicted_gap_points": -34.6,
+      "predicted_open": 25597.4,
+      "direction": "GAP UP",
+      "prob_up": 43.7,
+      "prob_flat": 21.1,
+      "prob_down": 35.1
+    },
+    {
+      "sp500_scenario_pct": -1.5,
+      "predicted_gap_pct": -0.09,
+      "predicted_gap_points": -22.2,
+      "predicted_open": 25609.8,
+      "direction": "GAP UP",
+      "prob_up": 43.6,
+      "prob_flat": 21.4,
+      "prob_down": 34.9
+    },
+    {
+      "sp500_scenario_pct": -1.0,
+      "predicted_gap_pct": -0.01,
+      "predicted_gap_points": -3.8,
+      "predicted_open": 25628.2,
+      "direction": "GAP UP",
+      "prob_up": 46.7,
+      "prob_flat": 23.4,
+      "prob_down": 30.0
+    },
+    {
+      "sp500_scenario_pct": -0.5,
+      "predicted_gap_pct": 0.07,
+      "predicted_gap_points": 18.7,
+      "predicted_open": 25650.7,
+      "direction": "GAP UP",
+      "prob_up": 49.4,
+      "prob_flat": 26.2,
+      "prob_down": 24.4
+    },
+    {
+      "sp500_scenario_pct": 0.0,
+      "predicted_gap_pct": 0.12,
+      "predicted_gap_points": 30.4,
+      "predicted_open": 25662.4,
+      "direction": "GAP UP",
+      "prob_up": 53.3,
+      "prob_flat": 25.8,
+      "prob_down": 20.9
+    },
+    {
+      "sp500_scenario_pct": 0.5,
+      "predicted_gap_pct": 0.17,
+      "predicted_gap_points": 44.2,
+      "predicted_open": 25676.2,
+      "direction": "GAP UP",
+      "prob_up": 64.0,
+      "prob_flat": 21.4,
+      "prob_down": 14.6
+    },
+    {
+      "sp500_scenario_pct": 1.0,
+      "predicted_gap_pct": 0.25,
+      "predicted_gap_points": 63.3,
+      "predicted_open": 25695.3,
+      "direction": "GAP UP",
+      "prob_up": 79.1,
+      "prob_flat": 11.3,
+      "prob_down": 9.6
+    },
+    {
+      "sp500_scenario_pct": 1.5,
+      "predicted_gap_pct": 0.28,
+      "predicted_gap_points": 72.8,
+      "predicted_open": 25704.8,
+      "direction": "GAP UP",
+      "prob_up": 79.1,
+      "prob_flat": 11.3,
+      "prob_down": 9.6
+    },
+    {
+      "sp500_scenario_pct": 2.0,
+      "predicted_gap_pct": 0.32,
+      "predicted_gap_points": 82.7,
+      "predicted_open": 25714.7,
+      "direction": "GAP UP",
+      "prob_up": 79.1,
+      "prob_flat": 11.3,
+      "prob_down": 9.6
+    }
+  ],
+  "generated_at": "2026-12-04T04:04:12.362752"
+}

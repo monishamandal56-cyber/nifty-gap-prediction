@@ -1,0 +1,27 @@
+=======================================================
+NIFTY 50 GAP PREDICTION
+Generated: 2026-12-04 04:04:12
+=======================================================
+Last close    : 25632.00  (2026-12-04)
+Predicted gap : +0.06%  (+15.3 pts)
+Predicted open: 25647.30
+80% band      : 25536.90  to  25734.70
+Direction     : GAP UP
+Probabilities : Up 56.7%  |  Flat 23.4%  |  Down 19.9%
+
+STRANGLE SETUP (if inside band at 9:20 AM):
+  Sell Put  at 25487
+  Sell Call at 25815
+
+Top drivers:
+  US-Traded India ETF (INDA)       -0.080%
+  India VIX Level                  +0.058%
+  Crude Oil Move                   +0.038%
+  Dow Jones Return                 -0.031%
+  India VIX Daily Shift            +0.031%
+
+Historical validation:
+  OOF MAE      : 0.285%
+  OOF DirAcc   : 73.8%
+  CI80 coverage: 79.97%
+=======================================================
