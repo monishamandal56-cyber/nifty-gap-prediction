@@ -1,0 +1,204 @@
+{
+  "gap_pct": 0.3,
+  "gap_points": 75.4,
+  "last_close": 25562.6,
+  "predicted_open": 25638.0,
+  "expected_low": 25529.2,
+  "expected_high": 25727.9,
+  "direction": "GAP UP",
+  "prob_up": 82.0,
+  "prob_flat": 9.0,
+  "prob_down": 9.0,
+  "drivers": [
+    [
+      "dow_ret",
+      {
+        "value": 1.23,
+        "contribution_pct": 0.199
+      }
+    ],
+    [
+      "inda_intraday",
+      {
+        "value": 0.19,
+        "contribution_pct": 0.055
+      }
+    ],
+    [
+      "vix_level",
+      {
+        "value": 13.61,
+        "contribution_pct": 0.05
+      }
+    ],
+    [
+      "nasdaq_ret",
+      {
+        "value": 1.92,
+        "contribution_pct": 0.042
+      }
+    ],
+    [
+      "inda_ret",
+      {
+        "value": -0.17,
+        "contribution_pct": -0.026
+      }
+    ],
+    [
+      "sp500_ret",
+      {
+        "value": 1.46,
+        "contribution_pct": -0.02
+      }
+    ]
+  ],
+  "confidence_band_pct": 0.39,
+  "vol_scale": 1.0,
+  "lo_pct": -0.425,
+  "hi_pct": 0.352,
+  "date_of_last_close": "2026-12-21",
+  "validation_metrics": {
+    "test_samples": 729,
+    "directional_accuracy_pct": 73.5,
+    "mae_pct": 0.288,
+    "rmse_pct": 0.489,
+    "mae_points": 69.1,
+    "r2": 0.276,
+    "residual_std_oof": 0.4874,
+    "residual_p10": -0.4253,
+    "residual_p90": 0.3518,
+    "ci80_empirical_coverage_pct": 79.97
+  },
+  "drivers_formatted": [
+    {
+      "code": "dow_ret",
+      "name": "Dow Jones Return",
+      "current_value": 1.23,
+      "impact_pct": 0.199
+    },
+    {
+      "code": "inda_intraday",
+      "name": "INDA Intraday Trend",
+      "current_value": 0.19,
+      "impact_pct": 0.055
+    },
+    {
+      "code": "vix_level",
+      "name": "India VIX Level",
+      "current_value": 13.61,
+      "impact_pct": 0.05
+    },
+    {
+      "code": "nasdaq_ret",
+      "name": "Nasdaq Return",
+      "current_value": 1.92,
+      "impact_pct": 0.042
+    },
+    {
+      "code": "inda_ret",
+      "name": "US-Traded India ETF (INDA)",
+      "current_value": -0.17,
+      "impact_pct": -0.026
+    },
+    {
+      "code": "sp500_ret",
+      "name": "S&P 500 Return",
+      "current_value": 1.46,
+      "impact_pct": -0.02
+    }
+  ],
+  "scenario_matrix": [
+    {
+      "sp500_scenario_pct": -2.0,
+      "predicted_gap_pct": 0.1,
+      "predicted_gap_points": 25.7,
+      "predicted_open": 25588.3,
+      "direction": "GAP UP",
+      "prob_up": 50.5,
+      "prob_flat": 18.9,
+      "prob_down": 30.7
+    },
+    {
+      "sp500_scenario_pct": -1.5,
+      "predicted_gap_pct": 0.13,
+      "predicted_gap_points": 33.6,
+      "predicted_open": 25596.2,
+      "direction": "GAP UP",
+      "prob_up": 50.5,
+      "prob_flat": 18.9,
+      "prob_down": 30.7
+    },
+    {
+      "sp500_scenario_pct": -1.0,
+      "predicted_gap_pct": 0.17,
+      "predicted_gap_points": 44.5,
+      "predicted_open": 25607.1,
+      "direction": "GAP UP",
+      "prob_up": 52.8,
+      "prob_flat": 21.2,
+      "prob_down": 26.0
+    },
+    {
+      "sp500_scenario_pct": -0.5,
+      "predicted_gap_pct": 0.24,
+      "predicted_gap_points": 61.0,
+      "predicted_open": 25623.6,
+      "direction": "GAP UP",
+      "prob_up": 57.3,
+      "prob_flat": 20.7,
+      "prob_down": 22.0
+    },
+    {
+      "sp500_scenario_pct": 0.0,
+      "predicted_gap_pct": 0.28,
+      "predicted_gap_points": 71.2,
+      "predicted_open": 25633.8,
+      "direction": "GAP UP",
+      "prob_up": 59.8,
+      "prob_flat": 21.9,
+      "prob_down": 18.3
+    },
+    {
+      "sp500_scenario_pct": 0.5,
+      "predicted_gap_pct": 0.32,
+      "predicted_gap_points": 82.3,
+      "predicted_open": 25644.9,
+      "direction": "GAP UP",
+      "prob_up": 71.3,
+      "prob_flat": 16.5,
+      "prob_down": 12.2
+    },
+    {
+      "sp500_scenario_pct": 1.0,
+      "predicted_gap_pct": 0.38,
+      "predicted_gap_points": 97.8,
+      "predicted_open": 25660.4,
+      "direction": "GAP UP",
+      "prob_up": 86.9,
+      "prob_flat": 6.5,
+      "prob_down": 6.6
+    },
+    {
+      "sp500_scenario_pct": 1.5,
+      "predicted_gap_pct": 0.43,
+      "predicted_gap_points": 109.5,
+      "predicted_open": 25672.1,
+      "direction": "GAP UP",
+      "prob_up": 87.2,
+      "prob_flat": 6.2,
+      "prob_down": 6.5
+    },
+    {
+      "sp500_scenario_pct": 2.0,
+      "predicted_gap_pct": 0.46,
+      "predicted_gap_points": 117.8,
+      "predicted_open": 25680.4,
+      "direction": "GAP UP",
+      "prob_up": 87.2,
+      "prob_flat": 6.2,
+      "prob_down": 6.5
+    }
+  ],
+  "generated_at": "2026-12-21T10:20:10.671356"
+}
